@@ -28,6 +28,7 @@ Confirmed, must be kept on the homepage:
 
 - One HTML file: no framework, no build step.
 - No tracking and no cookies.
+- The cube shows the LinkedIn QR code by default, with the portrait visible on the side. No button for turning it.
 - A strict, hash-based Content-Security-Policy. Any change to the inline script or style needs its hash updated.
 
 Observed in the code:
@@ -38,7 +39,6 @@ Observed in the code:
 
 Open decisions (offered as must-keeps, not selected, so not commitments):
 
-- Whether the QR cube stays.
 - Whether the homepage stays in English only.
 - Whether the current wording and figures stay.
 
