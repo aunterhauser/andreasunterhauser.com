@@ -28,7 +28,8 @@ Confirmed, must be kept on the homepage:
 
 - One HTML file: no framework, no build step.
 - No tracking and no cookies.
-- The cube shows the LinkedIn QR code by default, with the portrait visible on the side. No button for turning it. On touch screens a button opens LinkedIn instead.
+- The cube shows the LinkedIn QR code by default, with the portrait framed on the side. Clicking or tapping it opens LinkedIn. No separate buttons.
+- The original, restrained look: small type, much empty space, one object. A larger, louder version was tried and rejected.
 - A strict, hash-based Content-Security-Policy. Any change to the inline script or style needs its hash updated.
 
 Observed in the code:
